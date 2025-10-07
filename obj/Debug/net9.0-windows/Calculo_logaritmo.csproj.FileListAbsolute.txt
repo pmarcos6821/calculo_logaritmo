@@ -1,0 +1,16 @@
+D:\Projetos\C#\Calculo_logaritmo\bin\Debug\net9.0-windows\Calculo_logaritmo.exe
+D:\Projetos\C#\Calculo_logaritmo\bin\Debug\net9.0-windows\Calculo_logaritmo.deps.json
+D:\Projetos\C#\Calculo_logaritmo\bin\Debug\net9.0-windows\Calculo_logaritmo.runtimeconfig.json
+D:\Projetos\C#\Calculo_logaritmo\bin\Debug\net9.0-windows\Calculo_logaritmo.dll
+D:\Projetos\C#\Calculo_logaritmo\bin\Debug\net9.0-windows\Calculo_logaritmo.pdb
+D:\Projetos\C#\Calculo_logaritmo\obj\Debug\net9.0-windows\Calculo_logaritmo.Form1.resources
+D:\Projetos\C#\Calculo_logaritmo\obj\Debug\net9.0-windows\Calculo_logaritmo.csproj.GenerateResource.cache
+D:\Projetos\C#\Calculo_logaritmo\obj\Debug\net9.0-windows\Calculo_logaritmo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projetos\C#\Calculo_logaritmo\obj\Debug\net9.0-windows\Calculo_logaritmo.AssemblyInfoInputs.cache
+D:\Projetos\C#\Calculo_logaritmo\obj\Debug\net9.0-windows\Calculo_logaritmo.AssemblyInfo.cs
+D:\Projetos\C#\Calculo_logaritmo\obj\Debug\net9.0-windows\Calculo_logaritmo.csproj.CoreCompileInputs.cache
+D:\Projetos\C#\Calculo_logaritmo\obj\Debug\net9.0-windows\Calculo_logaritmo.dll
+D:\Projetos\C#\Calculo_logaritmo\obj\Debug\net9.0-windows\refint\Calculo_logaritmo.dll
+D:\Projetos\C#\Calculo_logaritmo\obj\Debug\net9.0-windows\Calculo_logaritmo.pdb
+D:\Projetos\C#\Calculo_logaritmo\obj\Debug\net9.0-windows\Calculo_logaritmo.genruntimeconfig.cache
+D:\Projetos\C#\Calculo_logaritmo\obj\Debug\net9.0-windows\ref\Calculo_logaritmo.dll
